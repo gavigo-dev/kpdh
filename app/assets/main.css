@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: 'Huntrix Main';
+    src: url('/fonts/KDPH_Main_Font.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Huntrix Header';
+    src: url('/fonts/KPDH_Header_Font.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    cursor: url('/img/cursor.png'), auto;
+}
+.cursor-pointer:hover,
+.cursor-pointer *:hover,
+button:hover,
+a:hover {
+    cursor:
+        url('/img/cursor-pointer.png') 5 0,
+        auto !important;
+}
